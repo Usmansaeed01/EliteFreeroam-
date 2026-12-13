@@ -10,3 +10,6 @@ Downloads are verified against their SHA-256 hashes and applied
 automatically through `Update.EFR.exe`.
 
 Join our Discord: https://discord.gg/u3nz4CBnwK
+
+The displayed launcher version comes from `version.txt` in this
+repository, so a version bump alone never forces a full exe download.
