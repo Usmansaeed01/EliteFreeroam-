@@ -1,0 +1,26 @@
+{
+  "version": "1.5.6",
+  "files": [
+    {
+      "name": "EliteFreeroam.exe",
+      "target": "EliteFreeroam.exe",
+      "url": "http://145.241.125.111:8000/updates/EliteFreeroam.exe",
+      "sha256": "97d8dc761e670c776f070c388d943c216975a352e97c1a52fc05e13162908551",
+      "size": 74674230
+    },
+    {
+      "name": "EFR.Client.dll",
+      "target": "client/EFR.Client.dll",
+      "url": "http://145.241.125.111:8000/updates/EFR.Client.dll",
+      "sha256": "95fbc84602bbac85e320d6659f70cea36cdffbb758ade26712ebbcb993804210",
+      "size": 1888256
+    },
+    {
+      "name": "EFR.Core.dll",
+      "target": "client/EFR.Core.dll",
+      "url": "http://145.241.125.111:8000/updates/EFR.Core.dll",
+      "sha256": "153540a650ec7c58bb3c5cfdc25a4369408c23d901c1ae31b7f7cca3b674c595",
+      "size": 920576
+    }
+  ]
+}
