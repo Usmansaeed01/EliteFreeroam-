@@ -1,11 +1,11 @@
 {
-  "version": "1.5.7",
+  "version": "1.5.8",
   "files": [
     {
       "name": "EliteFreeroam.exe",
       "target": "EliteFreeroam.exe",
       "url": "http://145.241.125.111:8000/updates/EliteFreeroam.exe",
-      "sha256": "c9609ab5c455cd1d2b1c7db7a48407e69b768ebdd47fe3a02e4d542d0c8d3b67",
+      "sha256": "18298e7558d0879149e0c9faccc44c84947a154f5bd63cfc42575cf22158f8c5",
       "size": 74677302
     },
     {
