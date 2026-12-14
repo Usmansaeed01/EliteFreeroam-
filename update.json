@@ -9,8 +9,8 @@
     },
     {
       "name": "EFR.Client.dll",
-      "sha256": "51b663089e0dcff3a196a18095fa506ce038a23c22ab4963650a5eebc64173ef",
-      "size": 1930752,
+      "sha256": "4baae3debc12cc100545b2ee7d98eb486c9aadf2bf5953e2f4a3d1e6492471f3",
+      "size": 1931264,
       "target": "client/EFR.Client.dll",
       "url": "http://145.241.125.111:8000/updates/EFR.Client.dll"
     },
@@ -22,5 +22,5 @@
       "url": "http://145.241.125.111:8000/updates/EFR.Core.dll"
     }
   ],
-  "version": "1.5.37"
+  "version": "1.5.38"
 }
