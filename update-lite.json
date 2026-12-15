@@ -2,8 +2,8 @@
   "files": [
     {
       "name": "EliteFreeroam.exe",
-      "sha256": "7d7ca2b817b87e3eda6ddc7e37b63d669b4ad902b7769b873511dedc07d08a9c",
-      "size": 3263558,
+      "sha256": "edb23fb2ef39b7ab7bc9ecaf58d97a62cee71b4b08939367be350f2f460090cb",
+      "size": 3279430,
       "target": "EliteFreeroam.exe",
       "url": "http://145.241.125.111:8000/updates/EliteFreeroam-Lite.exe"
     },
@@ -22,5 +22,5 @@
       "url": "http://145.241.125.111:8000/updates/EFR.Core.dll"
     }
   ],
-  "version": "1.5.53"
+  "version": "1.5.54"
 }
