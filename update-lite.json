@@ -2,8 +2,8 @@
   "files": [
     {
       "name": "EliteFreeroam.exe",
-      "sha256": "143a7ff1a5c5fbeaef3df45597b47a16dfddeb57a66f36c98e0f88c80dc0b293",
-      "size": 6788678,
+      "sha256": "557a5780f59b2cb1789770acc627980edd27e858c5a7e5bcf2abf49a661f1e94",
+      "size": 6790726,
       "target": "EliteFreeroam.exe",
       "url": "http://145.241.125.111:8000/updates/EliteFreeroam-Lite.exe"
     },
