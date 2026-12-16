@@ -9,18 +9,18 @@
     },
     {
       "name": "EFR.Client.dll",
-      "sha256": "fa4ab61ce832088c892d38009c619854fe7674dfe946d05ca721a86db3cc67d1",
-      "size": 1939968,
+      "sha256": "05ea889cf2f007c6854b24169481a353d72b6db08859fe59e1cc8c3b75e2b694",
+      "size": 1942016,
       "target": "client/EFR.Client.dll",
       "url": "http://145.241.125.111:8000/updates/EFR.Client.dll"
     },
     {
       "name": "EFR.Core.dll",
-      "sha256": "56b3b04316ca03442517e7b5bee81076bbd6a20f4b679c2f96b2227cdd0a0658",
+      "sha256": "85abf631871a2850f28eb2b22fa1c6a655b202f57120a7ae536667d747b5ef68",
       "size": 927744,
       "target": "client/EFR.Core.dll",
       "url": "http://145.241.125.111:8000/updates/EFR.Core.dll"
     }
   ],
-  "version": "1.5.71"
+  "version": "1.5.72"
 }
