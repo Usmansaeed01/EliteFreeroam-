@@ -2,8 +2,8 @@
   "files": [
     {
       "name": "EliteFreeroam.exe",
-      "sha256": "04f44e001f488c25e28cecd22162b242832e113b529812b75b60fbb6cac5aed9",
-      "size": 78315576,
+      "sha256": "b3af8f8c0d00162f1ca0a16392d643c8eff3d49c4d2392f36e06c82b0e84c5a2",
+      "size": 78327864,
       "target": "EliteFreeroam.exe",
       "url": "http://145.241.125.111:8000/updates/EliteFreeroam.exe"
     },
@@ -23,5 +23,12 @@
     }
   ],
   "version": "1.5.82",
-  "signature": "tFLrR/RpbZGw7zCeHowEgYfWSIEGku6KCgoTahzZrP1E9JdWaXowhNtNdsqYujFDu2ciPP0BfvhrZIc8/H3o2w=="
+  "resource": {
+    "name": "EFR.res",
+    "url": "http://145.241.125.111:8000/updates/EFR.res",
+    "sha256": "c74464d3ce7a6817831c4c89f3c4b15bdcaa02fb9f547dce9571c900c568c771",
+    "size": 10079531
+  },
+  "signature": "rDl5kkc0KHH3zFQ51RSfbWtJySkfgncUyAIUtaB/UuEnca/HtvQeP2LMQoHdQgadgx4Fc8uUKmWdyU/Scdmadg==",
+  "resourceSignature": "KgbuqM3xQW9c86upF6LcGFRXz2g9al5P916TPSgYfhvoAyogyFLnM3dyKyLUq6dJZ0OhCIHui5jA4kVKKy5Tbg=="
 }
