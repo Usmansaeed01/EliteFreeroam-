@@ -2,8 +2,8 @@
   "files": [
     {
       "name": "EliteFreeroam.exe",
-      "sha256": "53dc5c9f1e7e1011303eb3432637f2d952e689c283ed06f57ddd21d3b7d836cb",
-      "size": 6836294,
+      "sha256": "db26d397dfca384746a849dd21e4a224fe1dda25f13b4a08b54f9461c0bce3fe",
+      "size": 6837830,
       "target": "EliteFreeroam.exe",
       "url": "http://145.241.125.111:8000/updates/EliteFreeroam-Lite.exe"
     },
@@ -23,5 +23,5 @@
     }
   ],
   "version": "1.5.82",
-  "signature": "/JY0rU7gBkEC/J7aJjwwHLR7vu/fQkiflIL297XKPkYuHDJBXlGfmPQCrvpl8C\u002BOLSGMDQHxmtV9ONHFBSEsTQ=="
+  "signature": "PzYyNTQKWQC30aRtbIlBukJ5Bk/G9X7e36KKOilE8b70S0JO73YlMiibSCb8sVZ/SPEmQCxJChsFjRcNI99zUw=="
 }
