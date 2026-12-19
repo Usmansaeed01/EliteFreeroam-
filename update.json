@@ -9,26 +9,26 @@
     },
     {
       "name": "EFR.Client.dll",
-      "sha256": "03e561a75ee10fc8032f10e3b66dcdfb1b59bd1bdc94a0500e769cd3026b7efa",
-      "size": 2004480,
+      "sha256": "ec1169c3815e44a254cf97452bdd49c9da910201602b40a4b3912aee82312dcf",
+      "size": 2006016,
       "target": "client/EFR.Client.dll",
       "url": "http://145.241.125.111:8000/updates/EFR.Client.dll"
     },
     {
       "name": "EFR.Core.dll",
-      "sha256": "5b6ae68410312ee51d493c58875842343b0303d324f8d6e213c7e912cfb1f300",
-      "size": 935936,
+      "sha256": "68441384dc590d492a468dd5d86ba079fcfa5c8cf07147753eb532938e3f1e2b",
+      "size": 936448,
       "target": "client/EFR.Core.dll",
       "url": "http://145.241.125.111:8000/updates/EFR.Core.dll"
     }
   ],
-  "version": "1.5.99",
+  "version": "1.6.0",
   "resource": {
     "name": "EFR.res",
     "url": "http://145.241.125.111:8000/updates/EFR.res",
-    "sha256": "48be73267088788aa94a7a3b676648a02638ddaf7c6a862739ac6eb101a9ee14",
-    "size": 1258497
+    "sha256": "58d89dd8c3faebff2014c83ae460ab87a4d86cf53fecf0b52349023ee304d5b5",
+    "size": 1259914
   },
-  "signature": "aPZzqO8s3uk9oRj/0RB/0V0k/mNsFt\u002BOLAgXj6oBzvVdhGDW9vlOcpDvl47GZt3lPtouVtTx9Zg4XuCA/R827w==",
-  "resourceSignature": "oKgtg1iGFAvN7GI7S5mqz7fWUBHZwmNNH9\u002Bz8KJ\u002B9RG0MdWzIqQBjVLoFwoLSuZIJyb6ld22fqa47/5zpeJ29g=="
+  "signature": "/KCKptW9K3p4I33SILu3pHNnhsi5UkrHSzXLxK\u002BFM9xyUgUXOB8nFAWWdrQtfcAH1MdQF\u002B0uzjXQZdwX3WGiRA==",
+  "resourceSignature": "d\u002Be34vKbqTB3t5nEflzSJHLQRMi5XbxnpuS9AImAWdpZVXJaWbDgDmqGV7ufyFzufuy5x/gozY8E1myUF/pnug=="
 }
