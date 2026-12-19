@@ -2,8 +2,8 @@
   "files": [
     {
       "name": "EliteFreeroam.exe",
-      "sha256": "d223dbd1c95297f6816ad505da6f03ceb9fd51fab1e12f007cbdf540fafe4bc1",
-      "size": 74942637,
+      "sha256": "0e005ac4c7419c96120fee7dbde5df39f136de4601c082f51d8bec4013c1631b",
+      "size": 78673974,
       "target": "EliteFreeroam.exe",
       "url": "http://145.241.125.111:8000/updates/EliteFreeroam.exe"
     },
@@ -22,13 +22,13 @@
       "url": "http://145.241.125.111:8000/updates/EFR.Core.dll"
     }
   ],
-  "version": "1.6.9",
+  "version": "1.7.0",
   "resource": {
     "name": "EFR.res",
     "url": "http://145.241.125.111:8000/updates/EFR.res",
     "sha256": "dd4ab24e229037499ae0c7516173d2289069599f189d18463d5f73c845f24dcc",
     "size": 1266908
   },
-  "signature": "6q674qWRYjKtcrignmuaS4GhQwSgHTWgoWKmUeaa1TGmn8QRnxfYYTnJPw6wbivVgej61t6R\u002B3SMTwMLQdVxnQ==",
-  "resourceSignature": "GaulS4i3nVzXz38Pt/uHOsDqp8\u002Bbh1XeCBxvzRJgqw\u002BKjq9DcOHh0Q9DTR0AM3ojCRJrt1hxSEkTEpzIR4Dytg=="
+  "signature": "bHDCnAdTPtPEU/19GZTr7PKtt0H8UfEwVFjmZuZydzpWFgNL2uZjATqrEaEGTVZ8vJUwGAV9b2SuqMSrAgMhXA==",
+  "resourceSignature": "ye0sLFZWFS/RTNqpFgp8JQbkwo6zMBjbSpT92bLdpbYv/s5GNUlndqP6x579JaHPxtS2lwCM\u002Br3bhHDwYcIXGw=="
 }
