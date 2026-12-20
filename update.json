@@ -2,33 +2,33 @@
   "files": [
     {
       "name": "EliteFreeroam.exe",
-      "sha256": "7f4a44fc5237a93c667c47f68830735a6cc6c391bc0d240a6c51ec7d8e6f017d",
-      "size": 75020461,
+      "sha256": "62635b76c6f39171b475940025fd542a27286a2c08f4ece4b5baa6f682be5bce",
+      "size": 75029165,
       "target": "EliteFreeroam.exe",
       "url": "http://145.241.125.111:8000/updates/EliteFreeroam.exe"
     },
     {
       "name": "EFR.Client.dll",
-      "sha256": "307d5f39ac8a0f41d73abac9e7110d1dc1b1eb4fb9765ede02422a90bb22e982",
+      "sha256": "b763a574843a27b0de43714d5a37435cc4cdc487e28f15e327f38867ab6765ce",
       "size": 2006528,
       "target": "client/EFR.Client.dll",
       "url": "http://145.241.125.111:8000/updates/EFR.Client.dll"
     },
     {
       "name": "EFR.Core.dll",
-      "sha256": "7322cf3da165793844dc9675233042c8ecc52edf995c88804e5cdc778dad63ee",
+      "sha256": "782995682b5d23807e51157b94a5e6fa4a40c83a9fac0fb2bea9b5585cb67940",
       "size": 936448,
       "target": "client/EFR.Core.dll",
       "url": "http://145.241.125.111:8000/updates/EFR.Core.dll"
     }
   ],
-  "version": "1.7.7",
+  "version": "1.7.8",
   "resource": {
     "name": "EFR.res",
-    "sha256": "9b6195ba1ff606d43f22e282d02c849e98d79711fc0c11d1d127ae2d6b30f86d",
-    "size": 1269515,
+    "sha256": "83eeda2f10ec4d4d4cfd30869de20a51fc6f5de6021a5fd6c90c20731b055150",
+    "size": 1269517,
     "url": "http://145.241.125.111:8000/updates/EFR.res"
   },
-  "signature": "U9aa6qU8yculHPU/6qlMwGNYSHvYG5Z\u002BPhcFdwgM2nfPuS1Io/DDUFRV0TiBZ\u002B01ksedNfY6UkVCj2ta\u002B16p\u002BA==",
-  "resourceSignature": "2IKwu3\u002BKcMtzLqU5wjz1ErcfjrWuW66VerzZskJOG4TYK9b0mxb9b2sexUEYJN01pCESTV5hU8n\u002BxoQ1eFnPFg=="
+  "signature": "oUUKGGJRPzAjSjp1z/T01lz5TAtcSDsM56gB1Jy5lg\u002BcCKpHPzphw3hDRZpZjcri7kC7h8dpPa6l2hgh6eyzLA==",
+  "resourceSignature": "qOrnzY/IquiFwjJv789GJDDr57H6hObGf/ddJdKa0Jlg1xFbkXkIe\u002BY9AQUFJoauhbgw7wkdvzpjl51VnMvyVQ=="
 }
