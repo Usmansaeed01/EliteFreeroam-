@@ -18,3 +18,14 @@ Author: THEDAREDEVIL (USMAN) — Elite Freeroam launcher, server and client.
 THEDAREDEVIL / Red DEAD (UIF SA-MP) is the same team's zone bot.
 Full project README (systems, fix history, working/pending status) is kept
 with the source and updated with every fix. Discord: https://discord.gg/u3nz4CBnwK
+
+## Admin Panel (web) — 21 Dec 2026
+
+Admin Panel exe ki jagah ab web par hai (admin login lazmi):
+http://145.241.125.111:8000/admin
+
+Users Edit mein Cash/Bank/Level/XP/Score/Kills/Deaths/Group/Rank/
+Wanted/Jail/Banner/Avatar/owned cars/password/hash/ban-unban/
+reset position/inventory view hai. Har edit audit history mein
+record hota hai. Launcher version abhi 1.7.12 hai, is update mein
+koi launcher exe download nahi hai.
