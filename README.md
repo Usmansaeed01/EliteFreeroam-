@@ -35,3 +35,7 @@ v1.7.16 live (22 Dec 2026): smoother rounded launcher UI everywhere,
 Messages scroll/send fixes, login picture mapping, DPI scaling,
 username/password input centering, search Enter no longer connects,
 Profile CONNECT state, maximize respects taskbar, Register layout fixes.
+
+v1.7.17 live (22 Dec 2026): Updating screen glitch fixed — one clean
+full-screen Updating screen, Welcome/Loading profile hidden during
+update, file name/percent/speed no longer overlap.
