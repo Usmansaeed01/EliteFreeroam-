@@ -30,3 +30,8 @@ full-screen banned appeal + multi-signal ban, avatar hover slip fix,
 Shop card wave, instant purchase notifications, Collection B2 ratio
 (peer same), avatar prices Penguin $5,000 and Red Bot/Pixel/Boruto/
 Obito/Naruto/Itachi $75,000-$100,000.
+
+v1.7.16 live (22 Dec 2026): smoother rounded launcher UI everywhere,
+Messages scroll/send fixes, login picture mapping, DPI scaling,
+username/password input centering, search Enter no longer connects,
+Profile CONNECT state, maximize respects taskbar, Register layout fixes.
