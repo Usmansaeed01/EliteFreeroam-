@@ -23,3 +23,10 @@ Admin web update (21 Dec 2026): atomic admin edit rollback, banner/avatar
 Auto clear, complete audit, password edit inside Users Edit, Delete
 Account with confirm/backup, account created + last login dates (real
 backend data). Launcher version unchanged 1.7.12.
+
+v1.7.15 live (22 Dec 2026): Login/Register + Remember me direct
+full-screen loading to Profile-first launcher, Steam-style CONNECT,
+full-screen banned appeal + multi-signal ban, avatar hover slip fix,
+Shop card wave, instant purchase notifications, Collection B2 ratio
+(peer same), avatar prices Penguin $5,000 and Red Bot/Pixel/Boruto/
+Obito/Naruto/Itachi $75,000-$100,000.
