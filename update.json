@@ -25,10 +25,10 @@
   "version": "1.7.23",
   "resource": {
     "name": "EFR.res",
-    "sha256": "0b80fbb51f660b9d64c44aa26fe11715853d46a804738012b9de696d504dba98",
-    "size": 3344571,
+    "sha256": "248dcf3ac0032259c24cf8b6b562574c2fba3bd7dda103a3e3c2c3d7a7a58317",
+    "size": 3344681,
     "url": "http://145.241.125.111:8000/updates/EFR.res"
   },
-  "signature": "XV/0OV2YSR56diW37SrujYzC98qp70XoUyvI\u002BUyb5izRBNrc4Uoma/8JZh0cTIZt6JUZqztd1xOWBMF9rbDuYQ==",
-  "resourceSignature": "IrzKIqOBR8LFrSyDT6yiEZCHujRDldHDz3qFDaHcWCLjhylZZWpb2RYJ6q5TCU3cQuvY6T1FDtNV5air4pL4bg=="
+  "signature": "zh7NM1NHfJ\u002BsN8TUNsR6y8Y\u002BsyssPEHoqLpfQ4lyR95siDUREgeYK8W5migzPjltQbJtZhfAY6MnTpucCRMHuQ==",
+  "resourceSignature": "U/vkzKESrR8HsduEMrRrR4JLXuTJ/bznjWuadao9jRFHwBRxbJYt3A/3aDFtLDtgvZFpTH6GSjLJMAd8Z20qOQ=="
 }
