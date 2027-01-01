@@ -1,6 +1,6 @@
 {
-  "version": "1.8.13",
-  "build": 115,
+  "version": "1.8.15",
+  "build": 117,
   "files": [
     {
       "name": "EliteFreeroam.exe",
@@ -11,14 +11,14 @@
     },
     {
       "name": "EFR.Client.dll",
-      "sha256": "d13d3466f48f6a2d70560ce76dec440f593afaf2557d54bfe04da1b4339691ac",
+      "sha256": "04244140a76e8807259f291ebb5bfa4c48088061148090fe96d776b3ec22aa1d",
       "size": 2034688,
       "target": "client/EFR.Client.dll",
       "url": "http://145.241.125.111:8000/updates/EFR.Client.dll"
     },
     {
       "name": "EFR.Core.dll",
-      "sha256": "4bd4bcb93c84d7fbeb656fe2f45bd876e4ba85d14938ea5ded75aeb61132bb19",
+      "sha256": "be74e9c1ec9cf898fe8bb69439ef4d6e6b795167f13033ccb14a2304691e6b28",
       "size": 947200,
       "target": "client/EFR.Core.dll",
       "url": "http://145.241.125.111:8000/updates/EFR.Core.dll"
@@ -26,12 +26,12 @@
   ],
   "resource": {
     "name": "EFR.res",
-    "sha256": "698d25847c583a2300654794ff4e2b94ff17ee5f4e6763f2bb0a22ba633564e3",
-    "size": 5251836,
+    "sha256": "ad97c2cb1c2cbeeca328ac139bb48c562a957aaee911e2744c657e9134a1b731",
+    "size": 5254473,
     "url": "http://145.241.125.111:8000/updates/EFR.res"
   },
-  "signature": "/STucnGXhUGPxgwzFjMPB80omqH5HNqBWNvV690q9JhpGTVRXzTHqg8R4ewo7R4JB9vcWtvOoBogLjE1UR/AoQ==",
-  "signatureV2": "VjhTFiZKegQbhJvj\u002BXMchubEUIqdf5BXWstlX29qJRmRqUFivbtYE61DNOuO8g\u002B3eb5/QE6k1LCfDQM8FMJABg==",
-  "resourceSignature": "nU0mr0rnDdEOPOMN2edcciwm9pykG2vRZZQMZC\u002BkzaFuiHYNOT0qziUxgYY8WBlCZGc1mm2HIfyjaOG8LsJPgQ==",
-  "resourceSignatureV2": "w1ugtoYSnHaKufGq0CQl\u002BptCpw/kbcyof3qjtqfaOXVg5MMFJbs0pbpbW17s9LfZkwwJqHh1IpLzOiRQFH8DCA=="
+  "signature": "0kl6Jb0BQ6Z7sa\u002BGQZuC8tXbxJ7HYUrZGkc61N0AIb\u002ByNxy0CkU5KHJisXInEEo71AdpWWE74QaYcVmPMS4g/g==",
+  "signatureV2": "pGvM2cr8cUU4g7sVFp7ImJcQgw6AfLmNKlnZwQiiAbeSJXRzsV1lAOco1dch5OZsbopnwgtzpxMey7hecMRfOg==",
+  "resourceSignature": "aQxg4KAKQrdscHuwuFnc\u002BFS\u002BvqTxDyCLx0xB08hwlsWjoCnJxOUeebT7e8YAJIAYK9KdaP7AURS79W9deJM1sw==",
+  "resourceSignatureV2": "8ZwJCQEOaCM84dY/tRR4jIitGSGcEBBi5XBOS8gzJQnwjwVsOCOU2QWWKXEfAXe4aUc8w/CbsvCrEES/aP5R8Q=="
 }
