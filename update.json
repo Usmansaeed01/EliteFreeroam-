@@ -30,6 +30,8 @@
     "size": 5235117,
     "url": "http://145.241.125.111:8000/updates/EFR.res"
   },
-  "signature": "DxjKxbh02QG9Nuy8dgWUgIuyibmQ5jwGswBul/R84Q9lNJwq5YRsbOHiLAUbzMrdlLWmLii5q/Y9H6sBSD2BOQ==",
-  "resourceSignature": "332032T4tchh51NpjmNUtmDMiIZcv6tzxTeQ5VjvEY/Q14Fks2MNIMdm78XZUfW0zyyW9MFGiwe/Da58Jks0NQ=="
+  "signature": "XXCP3rQW\u002Bx4oNHNWRK/KVmTrtqvT7qwHgdzjsweleaJzVNDMJhroNLOdul/vpDkmCF1RnyizOoW4L0YQXaehRA==",
+  "resourceSignature": "zEAOcS21C19GXovw7Q5042PiJJyanBzpwrkF1bo9gUENL1EQ/olswNQvyf8jXR6llSyePU48\u002Bh7OFHZ1Tg/gXA==",
+  "signatureV2": "VjY\u002BjrdLV46EYyxd/\u002B\u002B05zCq8DbCaUqY8BvYNTXOtjC2DDSw6czRNK37sOeGieJwN7QKA1qV\u002B8KUMe\u002BmVu1APg==",
+  "resourceSignatureV2": "LN29\u002B\u002BCHl6D69TLv/CwIynsSp4ETUhhTzatGg1KQ/39uoCvxMiH5xhGO/g2h8YJwSf1XEwfm\u002BoVPN/uJYMYFsw=="
 }
