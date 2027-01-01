@@ -1,6 +1,6 @@
 {
-  "version": "1.8.7",
-  "build": 109,
+  "version": "1.8.13",
+  "build": 115,
   "files": [
     {
       "name": "EliteFreeroam.exe",
@@ -11,14 +11,14 @@
     },
     {
       "name": "EFR.Client.dll",
-      "sha256": "4380b2bb2920c7b8661ad14edb3ecff7d6a8865e4867545ad201771c0741077f",
+      "sha256": "d13d3466f48f6a2d70560ce76dec440f593afaf2557d54bfe04da1b4339691ac",
       "size": 2034688,
       "target": "client/EFR.Client.dll",
       "url": "http://145.241.125.111:8000/updates/EFR.Client.dll"
     },
     {
       "name": "EFR.Core.dll",
-      "sha256": "05fba685ecee2accd3386106e189bdf675de66cdbfcd2bbec5afbbcc6597c7c8",
+      "sha256": "4bd4bcb93c84d7fbeb656fe2f45bd876e4ba85d14938ea5ded75aeb61132bb19",
       "size": 947200,
       "target": "client/EFR.Core.dll",
       "url": "http://145.241.125.111:8000/updates/EFR.Core.dll"
@@ -26,12 +26,12 @@
   ],
   "resource": {
     "name": "EFR.res",
-    "sha256": "30c24a4d146fcdbef48429029b348d10287aee994b103336ca61cba677781b61",
-    "size": 5235117,
+    "sha256": "698d25847c583a2300654794ff4e2b94ff17ee5f4e6763f2bb0a22ba633564e3",
+    "size": 5251836,
     "url": "http://145.241.125.111:8000/updates/EFR.res"
   },
-  "signature": "XXCP3rQW\u002Bx4oNHNWRK/KVmTrtqvT7qwHgdzjsweleaJzVNDMJhroNLOdul/vpDkmCF1RnyizOoW4L0YQXaehRA==",
-  "resourceSignature": "zEAOcS21C19GXovw7Q5042PiJJyanBzpwrkF1bo9gUENL1EQ/olswNQvyf8jXR6llSyePU48\u002Bh7OFHZ1Tg/gXA==",
-  "signatureV2": "VjY\u002BjrdLV46EYyxd/\u002B\u002B05zCq8DbCaUqY8BvYNTXOtjC2DDSw6czRNK37sOeGieJwN7QKA1qV\u002B8KUMe\u002BmVu1APg==",
-  "resourceSignatureV2": "LN29\u002B\u002BCHl6D69TLv/CwIynsSp4ETUhhTzatGg1KQ/39uoCvxMiH5xhGO/g2h8YJwSf1XEwfm\u002BoVPN/uJYMYFsw=="
+  "signature": "/STucnGXhUGPxgwzFjMPB80omqH5HNqBWNvV690q9JhpGTVRXzTHqg8R4ewo7R4JB9vcWtvOoBogLjE1UR/AoQ==",
+  "signatureV2": "VjhTFiZKegQbhJvj\u002BXMchubEUIqdf5BXWstlX29qJRmRqUFivbtYE61DNOuO8g\u002B3eb5/QE6k1LCfDQM8FMJABg==",
+  "resourceSignature": "nU0mr0rnDdEOPOMN2edcciwm9pykG2vRZZQMZC\u002BkzaFuiHYNOT0qziUxgYY8WBlCZGc1mm2HIfyjaOG8LsJPgQ==",
+  "resourceSignatureV2": "w1ugtoYSnHaKufGq0CQl\u002BptCpw/kbcyof3qjtqfaOXVg5MMFJbs0pbpbW17s9LfZkwwJqHh1IpLzOiRQFH8DCA=="
 }
